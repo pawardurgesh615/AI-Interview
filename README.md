@@ -1,4 +1,3 @@
-# AI-Interview
 # AI Interviewer
 
 A web-based mock interview application built with **Python**, **Streamlit**, and the **Google Gemini API**. It allows users to practice interviews, get AI-generated scores and feedback, and track their progress over time.
